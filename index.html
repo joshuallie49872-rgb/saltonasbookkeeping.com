@@ -314,7 +314,7 @@
               <input type="hidden" name="_subject" value="New website inquiry — Saltonas Bookkeeping" />
               <input type="hidden" name="_template" value="table" />
               <input type="hidden" name="_next" value="https://saltonasbookkeeping.com/thanks.html" />
-              <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off" />
+              <input type="text" name="_honey" class="honeypot" hidden tabindex="-1" autocomplete="off" aria-label="Leave this field empty" />
 
               <label>
                 <span data-i18n="form_name">Name</span>
@@ -506,12 +506,14 @@
       menuButton.addEventListener("click", () => {
         const open = mobileMenu.classList.toggle("open");
         menuButton.setAttribute("aria-expanded", String(open));
+        menuButton.setAttribute("aria-label", open ? "Close menu" : "Open menu");
       });
 
       mobileMenu.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
         mobileMenu.classList.remove("open");
         menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open menu");
         });
       });
     }
@@ -523,6 +525,22 @@
       });
     }
   </script>
-  <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
+  <script>
+  // Give Credly-generated frames meaningful titles without changing their content.
+  (() => {
+    const labelFrames = () => document.querySelectorAll(".badge-tile").forEach(tile => {
+      const label = tile.querySelector(".badge-verify")?.textContent.trim();
+      if (!label) return;
+      tile.querySelectorAll("iframe").forEach(frame => {
+        if (!frame.getAttribute("title")?.trim()) frame.setAttribute("title", label + " — Credly verification badge");
+      });
+    });
+    document.querySelectorAll(".badge-grid").forEach(grid => {
+      new MutationObserver(labelFrames).observe(grid, {childList:true,subtree:true});
+    });
+    labelFrames();
+  })();
+</script>
+<script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
 </body>
 </html>

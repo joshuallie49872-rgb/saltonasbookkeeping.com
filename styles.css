@@ -7,9 +7,9 @@
   --paper-2:#fbf8f5;
   --white:#ffffff;
   --text:#2a3a49;
-  --muted:#687785;
+  --muted:#526372;
   --border:#dce4eb;
-  --green:#1f9e75;
+  --green:#13795b;
   --shadow:0 18px 45px rgba(26,53,82,.10);
   --radius:20px;
 }
@@ -417,7 +417,7 @@ footer{background:var(--paper);border-top:1px solid rgba(33,70,111,.12);padding:
 .contact-form input,
 .contact-form textarea{
   width:100%;
-  border:1px solid #cfd9e2;
+  border:1px solid #8193a3;
   border-radius:10px;
   padding:11px 12px;
   background:#fff;
@@ -449,14 +449,7 @@ footer{background:var(--paper);border-top:1px solid rgba(33,70,111,.12);padding:
   text-decoration:underline;
   color:var(--navy);
 }
-.honeypot{
-  position:absolute !important;
-  left:-9999px !important;
-  width:1px !important;
-  height:1px !important;
-  opacity:0 !important;
-  pointer-events:none !important;
-}
+.honeypot{display:none !important;}
 .contact-details{
   margin-top:28px;
 }
@@ -609,3 +602,9 @@ footer{background:var(--paper);border-top:1px solid rgba(33,70,111,.12);padding:
 .team-bio p+p{margin-top:12px}
 .team-card .eyebrow{margin:0 0 8px}
 @media(max-width:700px){.team-grid{grid-template-columns:1fr;gap:16px}.team-card{padding:24px}.credential-panel{padding:16px}.badge-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}}
+
+/* Accessibility: visible keyboard focus, non-color cues and reduced motion. */
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #2f5f91;outline-offset:3px}
+.contact-card .contact-actions a:focus-visible,.contact-card .contact-actions button:focus-visible{outline-color:#fff}
+.credential-panel a:not(.button),.services-section .card h3 a,.process-section .card h3 a{text-decoration:underline;text-underline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}.button:hover{transform:none}}
