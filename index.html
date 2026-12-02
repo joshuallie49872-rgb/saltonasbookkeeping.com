@@ -38,6 +38,10 @@
       {
         "@type": "State",
         "name": "Oregon"
+      },
+      {
+        "@type": "State",
+        "name": "Washington"
       }
     ],
     "hasOfferCatalog": {
@@ -81,7 +85,7 @@
       <nav class="desktop-nav" aria-label="Primary navigation">
         <a href="#services" data-i18n="nav_services">Services</a>
         <a href="#process" data-i18n="nav_process">Process</a>
-        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
         <a href="#contact" data-i18n="nav_contact">Contact</a>
       </nav>
 
@@ -96,7 +100,7 @@
     <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
       <a href="#services" data-i18n="nav_services">Services</a>
       <a href="#process" data-i18n="nav_process">Process</a>
-      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="about.html" data-i18n="nav_about">About</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
     </nav>
   </header>
@@ -265,19 +269,14 @@
             and dependable service.
           </p>
 
-          <div class="credential-card" aria-label="Professional credential">
-            <div class="credential-copy">
-              <span class="credential-kicker" data-i18n="credential_kicker">PROFESSIONAL CREDENTIAL</span>
-              <strong data-i18n="credential_title">QuickBooks Credential</strong>
-              <span data-i18n="credential_verified">Verified through Credly</span>
-            </div>
-            <div class="credly-badge">
-              <div data-iframe-width="150"
-                   data-iframe-height="270"
-                   data-share-badge-id="29b4f75f-d064-4464-b614-9fa7048b4021"
-                   data-share-badge-host="https://www.credly.com"></div>
-            </div>
-          </div>
+          <p class="team-link"><a class="button secondary" href="about.html" data-i18n="meet_team">Meet the Team</a></p>
+          <section class="credential-panel" aria-labelledby="credential-heading">
+            <p class="eyebrow" data-i18n="credential_kicker">PROFESSIONAL CREDENTIALS</p>
+            <h3 id="credential-heading" data-i18n="credential_title">Intuit QuickBooks credentials</h3>
+            <p data-i18n="credential_verified">View our credentials on Credly.</p>
+            <div class="badge-grid"><div class="badge-tile"><div class="badge-embed" data-iframe-width="150" data-iframe-height="270" data-share-badge-id="db34cedb-4fad-4e59-97e9-8f0cd8adac0c" data-share-badge-host="https://www.credly.com"></div><a class="badge-verify" href="https://www.credly.com/badges/db34cedb-4fad-4e59-97e9-8f0cd8adac0c/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify QuickBooks certification on Credly">QuickBooks certification</a></div><div class="badge-tile"><div class="badge-embed" data-iframe-width="150" data-iframe-height="270" data-share-badge-id="00ea9626-08e4-4b17-9b06-2d8d1bc84e2b" data-share-badge-host="https://www.credly.com"></div><a class="badge-verify" href="https://www.credly.com/badges/00ea9626-08e4-4b17-9b06-2d8d1bc84e2b/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify QuickBooks Workforce Certified on Credly">QuickBooks Workforce Certified</a></div><div class="badge-tile"><div class="badge-embed" data-iframe-width="150" data-iframe-height="270" data-share-badge-id="29b4f75f-d064-4464-b614-9fa7048b4021" data-share-badge-host="https://www.credly.com"></div><a class="badge-verify" href="https://www.credly.com/badges/29b4f75f-d064-4464-b614-9fa7048b4021/public_url" target="_blank" rel="noopener noreferrer" aria-label="Verify Intuit bookkeeping credential on Credly">Intuit bookkeeping credential</a></div></div>
+            <p><a href="about.html#credentials" data-i18n="all_credentials">See all credentials</a></p>
+          </section>
         </div>
       </div>
     </section>
@@ -356,6 +355,7 @@
         <span>Saltonas Bookkeeping</span>
       </div>
       <div class="footer-right">
+        <a href="about.html" data-i18n="nav_about">About Us</a>
         <a href="service-areas.html">Service Areas</a>
         <a href="privacy.html" data-i18n="privacy_policy">Privacy Policy</a>
         <span>© 2026 Saltonas Bookkeeping</span>
@@ -370,6 +370,8 @@
         nav_services: "Servicios",
         nav_process: "Proceso",
         nav_about: "Nosotros",
+        meet_team: "Conozca al equipo",
+        all_credentials: "Ver todas las credenciales",
         nav_contact: "Contacto",
         get_in_touch: "Contáctenos",
         hero_eyebrow: "CONTABILIDAD QUE APOYA A SU NEGOCIO",
@@ -419,9 +421,9 @@
         about_title: "Apoyo contable en el que puede confiar.",
         about_p1: "Saltonas Bookkeeping ofrece apoyo contable práctico para pequeños negocios que desean registros precisos sin complejidad innecesaria.",
         about_p2: "El enfoque es simple: libros organizados, atención al detalle, comunicación clara y servicio confiable.",
-        credential_kicker: "CREDENCIAL PROFESIONAL",
-        credential_title: "Credencial de QuickBooks",
-        credential_verified: "Verificada mediante Credly",
+        credential_kicker: "CREDENCIALES PROFESIONALES",
+        credential_title: "Credenciales de Intuit QuickBooks",
+        credential_verified: "Consulte nuestras credenciales en Credly.",
         contact_eyebrow: "CONTACTO",
         contact_title: "Hablemos de sus libros.",
         contact_intro: "Contáctenos por correo electrónico, chat en vivo o envíenos un mensaje rápido abajo.",
