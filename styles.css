@@ -608,3 +608,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .contact-card .contact-actions a:focus-visible,.contact-card .contact-actions button:focus-visible{outline-color:#fff}
 .credential-panel a:not(.button),.services-section .card h3 a,.process-section .card h3 a{text-decoration:underline;text-underline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}.button:hover{transform:none}}
+
+.team-link a:not(.button){text-decoration:underline;text-underline-offset:3px}

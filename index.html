@@ -21,58 +21,71 @@
   <link rel="stylesheet" href="styles.css" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Saltonas Bookkeeping",
-    "legalName": "Saltonas Bookkeeping LLC",
-    "url": "https://saltonasbookkeeping.com/",
-    "logo": "https://saltonasbookkeeping.com/icon-512.png",
-    "email": "saltonasbookkeeping@gmail.com",
-    "description": "Bookkeeping services for small businesses, including monthly bookkeeping, bank reconciliation, and catch-up or cleanup bookkeeping.",
-    "areaServed": [
-      {
-        "@type": "City",
-        "name": "Portland"
-      },
-      {
-        "@type": "State",
-        "name": "Oregon"
-      },
-      {
-        "@type": "State",
-        "name": "Washington"
-      }
-    ],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Bookkeeping Services",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Monthly Bookkeeping"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Bank Reconciliation"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Catch-Up and Cleanup Bookkeeping"
-          }
-        }
-      ]
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Saltonas Bookkeeping",
+  "legalName": "Saltonas Bookkeeping LLC",
+  "url": "https://saltonasbookkeeping.com/",
+  "logo": "https://saltonasbookkeeping.com/icon-512.png",
+  "email": "saltonasbookkeeping@gmail.com",
+  "description": "Bookkeeping services for small businesses, including monthly bookkeeping, bank reconciliation, and catch-up or cleanup bookkeeping.",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Portland"
+    },
+    {
+      "@type": "State",
+      "name": "Oregon"
+    },
+    {
+      "@type": "State",
+      "name": "Washington"
     }
-  }
-  </script>
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Bookkeeping Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Monthly Bookkeeping"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Bank Reconciliation"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Catch-Up and Cleanup Bookkeeping"
+        }
+      }
+    ]
+  },
+  "@id": "https://saltonasbookkeeping.com/#business",
+  "founder": {
+    "@id": "https://saltonasbookkeeping.com/about.html#julius"
+  },
+  "employee": [
+    {
+      "@id": "https://saltonasbookkeeping.com/about.html#julius"
+    },
+    {
+      "@id": "https://saltonasbookkeeping.com/about.html#aurea"
+    }
+  ]
+}
+</script>
+  <link rel="describedby" type="text/plain" href="/llms.txt" />
 </head>
 <body>
   <header class="site-header">
@@ -110,7 +123,7 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="eyebrow" data-i18n="hero_eyebrow">BOOKKEEPING THAT SUPPORTS YOUR BUSINESS</p>
-          <h1 data-i18n-html="hero_title">Bookkeeping<br />made simple.</h1>
+          <h1 data-i18n-html="hero_title">Small business<br />bookkeeping made simple.</h1>
           <p class="hero-text" data-i18n="hero_text">
             Reliable bookkeeping for small businesses so you can stay organized,
             understand your numbers, and focus on running your business.
@@ -281,6 +294,7 @@
       </div>
     </section>
 
+<section class="section services-section" aria-labelledby="specialized-heading"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="specialized_eyebrow">BOOKKEEPING FOR YOUR BUSINESS</p><h2 id="specialized-heading" data-i18n="specialized_title">Find the right bookkeeping support.</h2></div><div class="cards"><article class="card"><h3><a href="monthly-bookkeeping-portland.html" data-i18n="specialized_monthly">Monthly bookkeeping</a></h3><p data-i18n="specialized_monthly_desc">Ongoing reconciliations and organized records for small businesses.</p></article><article class="card"><h3><a href="bookkeeping-for-contractors.html" data-i18n="specialized_contractors">Contractors and trades</a></h3><p data-i18n="specialized_contractors_desc">Organize job expenses, materials and customer payments.</p></article><article class="card"><h3><a href="bookkeeping-for-landscapers.html" data-i18n="specialized_landscapers">Landscaping businesses</a></h3><p data-i18n="specialized_landscapers_desc">Keep job purchases, expenses and bank records in order.</p></article></div><p class="team-link"><a href="bookkeeping-for-massage-therapists.html" data-i18n="specialized_wellness">Bookkeeping for massage therapists</a> · <a href="service-areas.html" data-i18n="specialized_areas">View all service areas</a></p></div></section>
     <section class="section contact-section" id="contact">
       <div class="container">
         <div class="contact-card">
@@ -368,6 +382,16 @@
     const translations = {
       es: {
         nav_services: "Servicios",
+        specialized_eyebrow: "CONTABILIDAD PARA SU NEGOCIO",
+        specialized_title: "Encuentre el apoyo contable adecuado.",
+        specialized_monthly: "Contabilidad mensual",
+        specialized_monthly_desc: "Conciliaciones y registros organizados para pequeños negocios.",
+        specialized_contractors: "Contratistas y oficios",
+        specialized_contractors_desc: "Organice gastos de proyectos, materiales y pagos de clientes.",
+        specialized_landscapers: "Negocios de jardinería",
+        specialized_landscapers_desc: "Mantenga organizadas las compras, los gastos y los registros bancarios.",
+        specialized_wellness: "Contabilidad para masajistas",
+        specialized_areas: "Ver todas las áreas de servicio",
         nav_process: "Proceso",
         nav_about: "Nosotros",
         meet_team: "Conozca al equipo",
@@ -375,7 +399,7 @@
         nav_contact: "Contacto",
         get_in_touch: "Contáctenos",
         hero_eyebrow: "CONTABILIDAD QUE APOYA A SU NEGOCIO",
-        hero_title: "Contabilidad<br />hecha simple.",
+        hero_title: "Contabilidad para<br />pequeños negocios.",
         hero_text: "Contabilidad confiable para pequeños negocios, para que pueda mantenerse organizado, entender sus números y enfocarse en dirigir su negocio.",
         view_services: "Ver servicios",
         monthly_bookkeeping: "Contabilidad mensual",

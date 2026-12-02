@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /thanks.html
 
+# Public pages are available to search engines and AI agents.
 Sitemap: https://saltonasbookkeeping.com/sitemap.xml
